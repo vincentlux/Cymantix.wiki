@@ -1,7 +1,9 @@
-**Welcome to the Cymantix wiki!**
+# **Welcome to the Cymantix wiki!**
 **This page is under development. **
 
-**SIMPLE Language Example:**
+## **SIMPLE Language Example:**
+
+
 
 **?"Mike"**
 
