@@ -9,13 +9,13 @@
 
 **?"Mike" "Michael"**
 
-**?LAST 1 day EMAIL from 'enron'**
+**?LAST 1 day EMAIL 'enron'**
 
-**?LAST 1 year EMAIL from 'michael'**
+**?LAST 1 year EMAIL 'michael'**
 
-**?LAST 3 month EMAIL from "MIke"**
+**?LAST 3 month EMAIL "Mike"**
 
-**?LAST 2 EMAIL from "Mike"**
+**?LAST 2 EMAIL "Mike"**
 
 **?TOTAL EMAIL PDF**
 
